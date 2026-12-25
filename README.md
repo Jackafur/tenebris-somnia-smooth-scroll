@@ -16,7 +16,11 @@ This mod lifts the 60 lock so the game can run as fast as your monitor. The jump
 
 ## Does it speed the game up?
 
-Not in anything I tested. This is the first enemy walking at me and attacking at different frame rates.
+A tiny bit. Walking and running stay the same but attacks and some traps are about 1 to 3% faster than at the normal 60. It doesn't keep getting faster the higher you go either. 360 is about the same as 120.
+
+It looks like a rounding thing. At 60 the game waits for the next frame so each attack ends up a hair slower. With more frames it waits less.
+
+This is the first enemy walking at me and attacking at different frame rates.
 
 | Frame rate | Enemy walk speed | Time per attack |
 | --- | --- | --- |
@@ -27,7 +31,13 @@ Not in anything I tested. This is the first enemy walking at me and attacking at
 | 240 | 54.9 | 1.250 s |
 | 360 | 54.9 | 1.250 s |
 
-I also checked my own run speed and the damage from the electric wire at 60 and 165. Both were the same. The floor forks were tested up to 360. They go up and down about 3% faster than at 60 but they hit just as often and do the same damage. My own attacks did the same damage at 60 and 360. The pipe swings about 2% faster and the gun shoots about 3% faster. One early cutscene played at the right speed at both 60 and 360.
+This is everything else I checked.
+
+- **Run speed and electric wire damage:** the same at 60 and 165.
+- **Floor forks:** about 3% faster from 120 up to 360. At 360 they hit just as often and do the same damage as at 60.
+- **My pipe:** about 2% faster at 360. Same damage.
+- **My gun:** about 3% faster at 360. Same damage.
+- **One early cutscene:** the right speed at both 60 and 360.
 
 **Not tested:** Windows, bosses, the rest of the cutscenes, reloading and most of the puzzles. I made this on Linux.
 
