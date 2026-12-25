@@ -27,7 +27,7 @@ Not in anything I tested. This is the first enemy walking at me and attacking at
 | 240 | 54.9 | 1.250 s |
 | 360 | 54.9 | 1.250 s |
 
-I also checked my own run speed, the timing on the floor forks and the damage from the electric wire at 60 and 165. Damage and run speed were the same. The forks were about 2% faster. One early cutscene played at the right speed at both 60 and 360.
+I also checked my own run speed and the damage from the electric wire at 60 and 165. Both were the same. The floor forks were tested up to 360. They go up and down about 3% faster than at 60 but they hit just as often and do the same damage. One early cutscene played at the right speed at both 60 and 360.
 
 **Not tested:** Windows, bosses, the rest of the cutscenes, your own attacks and most of the puzzles. I made this on Linux.
 
@@ -35,8 +35,9 @@ I also checked my own run speed, the timing on the floor forks and the damage fr
 
 1. Download `UE4SS_v4.0.0.zip` from the [UE4SS releases page](https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/v4.0.0). That's the free mod loader this needs. Don't get the one that starts with zDEV.
 2. In Steam right click the game and pick **Manage > Browse local files**. Then open `TenebrisSomnia\Binaries\Win64`.
-3. Unzip UE4SS in there. `dwmapi.dll` should end up right next to `TenebrisSomnia-Win64-Shipping.exe`.
-4. Download `SmoothScroll.zip` from [this page's releases](../../releases) and unzip it into `ue4ss\Mods`. You should have `ue4ss\Mods\SmoothScroll`.
+3. Unzip UE4SS in there. `dwmapi.dll` should end up right next to `TenebrisSomnia-Win64-Shipping.exe`. If Windows put everything in an extra folder move what's inside it up or the mod won't load.
+4. Download `SmoothScroll.zip` from [this page's releases](../../releases) and unzip it into `ue4ss\Mods`. You should have `ue4ss\Mods\SmoothScroll` with a `Scripts` folder right inside it.
+   - UE4SS comes with a few mods of its own turned on. I tested with those off. To do the same open `ue4ss\Mods\mods.txt`, delete everything in it and save. SmoothScroll still loads.
 5. Start the game and turn on **VSync** in its settings. Without it you might see tearing.
 
 **On Linux or Steam Deck** also put this in the game's launch options.
