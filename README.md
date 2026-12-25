@@ -27,7 +27,7 @@ Not in anything I tested. This is the first enemy walking at me and attacking at
 | 240 | 54.9 | 1.250 s |
 | 360 | 54.9 | 1.250 s |
 
-I also checked my own run speed, the timing on the floor forks and the damage from the electric fence at 60 and 165. Damage and run speed were the same. The forks were about 2% faster. One early cutscene played at the right speed at both 60 and 360.
+I also checked my own run speed, the timing on the floor forks and the damage from the electric wire at 60 and 165. Damage and run speed were the same. The forks were about 2% faster. One early cutscene played at the right speed at both 60 and 360.
 
 **Not tested:** Windows, bosses, the rest of the cutscenes, your own attacks and most of the puzzles. I made this on Linux.
 
